@@ -5,7 +5,117 @@
 
 📡 Stage 1: Fetching remote data...
 
-⚠️ Warning: No API tokens configured. Using mock data.
+📊 Fetching WakaTime Stats...
+
+ ✓ Total Coding Time: 2,626 hrs 5 mins
+
+🌐 Fetching WakaTime Details (Languages, Editors, Categories)...
+  Trying Last 7 Days...
+   ✓ Found from Last 7 Days:
+     • 10 languages
+     • 5 editors
+     • 5 categories
+     • 3 operating systems
+
+   Top Languages:
+     • Python: 714 hrs 37 mins (27.2%)
+     • Markdown: 471 hrs 58 mins (18.0%)
+     • TypeScript: 408 hrs 32 mins (15.6%)
+     • TeX: 244 hrs 16 mins (9.3%)
+     • C#: 156 hrs 44 mins (6.0%)
+     • C: 145 hrs 23 mins (5.5%)
+     • Other: 71 hrs 51 mins (2.7%)
+     • JSON: 47 hrs 21 mins (1.8%)
+     • JavaScript: 38 hrs 7 mins (1.4%)
+     • C++: 30 hrs 18 mins (1.1%)
+
+   Top Editors:
+     • VS Code: 2,419 hrs 8 mins (92.2%)
+     • Trae: 160 hrs 59 mins (6.1%)
+     • Visual Studio: 23 hrs 44 mins (0.9%)
+
+🔐 Checking GitHub Token...
+
+🔐 Token 权限信息...
+
+### [7] Token 权限范围
+| 权限 | 说明 |
+|-----|------|
+| repo | 完全控制私有仓库 |
+| repo:status | 访问提交状态 |
+| public_repo | 访问公开仓库 |
+| workflow | 更新 GitHub Action 工作流 |
+
+✓ Token 有效 - 关联用户: shyu216
+
+👤 Fetching GitHub User Info...
+
+### [1] 用户信息
+| 项目 | 内容 |
+|-----|------|
+| 用户名 | shyu216 |
+| 用户ID | 79613808 |
+| 账号创建时间 | 2021-02-25 (大约5年前加入 GitHub) |
+| 最后更新 | 2026-12-11 |
+| 公开仓库数 | 101 个 |
+| 粉丝数 | 8 |
+| 关注数 | 42 |
+| 所在地 | Melbourne |
+| 个人简介 | Dropping commits, chugging coffee, and being deadline-ready. |
+
+### [2] 可访问的仓库 (按 star 排序，分页获取)
+
+ 第 1 页 (共从 https://api.github.com/user/79613808/repos?per_page=100&sort=stars&type=owner&page=2 获取):
+
+ - shyu216/lens_lab [public] - Interactive thin-lens / accommodation simulator fo
+   ⭐ 0 | 🍴 0 | 💻 JavaScript
+ - shyu216/EyeReal [public] - Offcial Code of EyeReal
+   ⭐ 0 | 🍴 0 | 💻 N/A
+ - shyu216/coc-wall-crafter [public] - No description
+   ⭐ 1 | 🍴 0 | 💻 HTML
+ - shyu216/ComfyUI_MiniMaxH3_Director [public] - Multi-segment MiniMax H3 Director for official Com
+   ⭐ 0 | 🍴 0 | 💻 N/A
+ - shyu216/XFeat_trt [public] - XFeat TensorRT C++
+   ⭐ 0 | 🍴 0 | 💻 C++
+ - shyu216/xfeat_cuda_graph [public] - No description
+   ⭐ 1 | 🍴 0 | 💻 Jupyter Notebook
+ - shyu216/EchoStyle [public] - EchoStyle: Unlocking High-Fidelity Video Stylizati
+   ⭐ 0 | 🍴 0 | 💻 N/A
+ - shyu216/hl2ss [public] - HoloLens 2 Sensor Streaming. Real-time streaming o
+   ⭐ 0 | 🍴 0 | 💻 C++
+ - shyu216/MeshSegNet [public] - PyTorch version of MeshSegNet for tooth segmentati
+   ⭐ 0 | 🍴 0 | 💻 Python
+ - shyu216/ALIKE [public] - ALIKE: Accurate and Lightweight Keypoint Detection
+   ⭐ 0 | 🍴 0 | 💻 N/A
+
+ 共获取 2 页 / 101 个仓库
+
+ 📊 总计: ⭐ 23 stars | 🍴 5 forks (101 repos)
+
+### [3] 所属组织
+ - csci3251-2021 - Playground of CSE students
+ - easyDG - easy Draw & Guess, the project of CSCI3100 GroupA1
+
+### [4] 最近的公开活动
+ - 推送代码到 shyu216/3ddisplay (2026-12-11)
+ - 推送代码到 shyu216/shyu-resume (2026-12-07)
+ - 推送代码到 shyu216/shyu-resume (2026-12-07)
+ - 推送代码到 shyu216/3ddisplay (2026-12-03)
+ - 推送代码到 shyu216/3ddisplay (2026-12-03)
+
+### [6] Starred 仓库
+
+ 最近 Star 了 10 个项目：
+ - WeijieMax/EyeReal ⭐119
+ - TakashiYoshinaga/AndroidXR-StarterKit ⭐13
+ - DerrickJ1612/xr-labs-for-snapdragon ⭐2
+ - MultiSet-AI/multiset-android-sdk ⭐20
+ - HBAI-Ltd/Toonflow-app ⭐24222
+ - diku-dk/Open-Full-Jaw ⭐67
+ - google-research/kubric ⭐2871
+ - gaoxiang12/slambook2 ⭐6816
+ - zhengqili/MegaDepth ⭐781
+ - hpatches/hpatches-dataset ⭐286
 
 📂 Stage 2: Loading local configurations...
    ✓ Loaded theme: stats-styles.yml
