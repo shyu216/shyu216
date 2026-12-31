@@ -202,94 +202,94 @@
 
     <!-- Flying code particles -->
     <g opacity="0">
-      <text x="36" y="8" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">]</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.4207571776759385s" begin="4.127439533017332s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 -2" dur="2.4207571776759385s" begin="4.127439533017332s" repeatCount="indefinite"/>
+      <text x="36" y="8" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">&amp;</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.8116974590766974s" begin="6.65441122907428s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 -2" dur="1.8116974590766974s" begin="6.65441122907428s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="11" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">()</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.892431107297329s" begin="5.31170667910194s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 2" dur="1.892431107297329s" begin="5.31170667910194s" repeatCount="indefinite"/>
+      <text x="18" y="11" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">@</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.1212641632334424s" begin="7.23739196135511s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 2" dur="2.1212641632334424s" begin="7.23739196135511s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="14" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">&amp;</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.3215703871152726s" begin="8.684489702432632s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 6" dur="2.3215703871152726s" begin="8.684489702432632s" repeatCount="indefinite"/>
+      <text x="36" y="14" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">||</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.5277307877775463s" begin="1.8235274982066798s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 6" dur="1.5277307877775463s" begin="1.8235274982066798s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="17" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">||</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.438790140195186s" begin="5.741003274818002s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 -2" dur="2.438790140195186s" begin="5.741003274818002s" repeatCount="indefinite"/>
+      <text x="18" y="17" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">)</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.7934804511150562s" begin="12.914984490174206s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 -2" dur="1.7934804511150562s" begin="12.914984490174206s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="10" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">!</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.9783953868988549s" begin="6.236903892362826s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 2" dur="1.9783953868988549s" begin="6.236903892362826s" repeatCount="indefinite"/>
+      <text x="36" y="10" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">()</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.6496914355694416s" begin="1.306422587985363s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 2" dur="1.6496914355694416s" begin="1.306422587985363s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="13" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">@</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.2874076106776318s" begin="3.786650113807227s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 6" dur="1.2874076106776318s" begin="3.786650113807227s" repeatCount="indefinite"/>
+      <text x="18" y="13" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">[]</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.8679959145305571s" begin="11.754906118693786s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 6" dur="1.8679959145305571s" begin="11.754906118693786s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="16" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">*</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.8895673918002398s" begin="6.378057369672313s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 -2" dur="1.8895673918002398s" begin="6.378057369672313s" repeatCount="indefinite"/>
+      <text x="36" y="16" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">:=</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.857326445931214s" begin="4.407837297958286s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 -2" dur="1.857326445931214s" begin="4.407837297958286s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="9" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">&lt;</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.9723964313435416s" begin="7.878704854297357s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 2" dur="1.9723964313435416s" begin="7.878704854297357s" repeatCount="indefinite"/>
+      <text x="18" y="9" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">(</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.114567510254831s" begin="4.320587826792946s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 2" dur="2.114567510254831s" begin="4.320587826792946s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="12" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">::</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.601708996420662s" begin="3.4873214816935834s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 6" dur="1.601708996420662s" begin="3.4873214816935834s" repeatCount="indefinite"/>
+      <text x="36" y="12" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">&lt;/&gt;</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.083802110928849s" begin="7.0715882183589525s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 6" dur="2.083802110928849s" begin="7.0715882183589525s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="15" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">:=</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.6107902279217023s" begin="6.161221652043162s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 -2" dur="1.6107902279217023s" begin="6.161221652043162s" repeatCount="indefinite"/>
+      <text x="18" y="15" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">{}</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.364831902799531s" begin="5.945588550303416s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 -2" dur="2.364831902799531s" begin="5.945588550303416s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="8" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">;</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.2935886920975963s" begin="10.476931550229166s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 2" dur="2.2935886920975963s" begin="10.476931550229166s" repeatCount="indefinite"/>
+      <text x="36" y="8" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">]</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.8098204979317056s" begin="3.9099534608753803s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 2" dur="1.8098204979317056s" begin="3.9099534608753803s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="11" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">)</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.8116567655844449s" begin="8.142421135853644s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 6" dur="1.8116567655844449s" begin="8.142421135853644s" repeatCount="indefinite"/>
+      <text x="18" y="11" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">/&gt;</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.1114706999554684s" begin="0.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 6" dur="2.1114706999554684s" begin="0.0s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="14" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">(</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.6984108111544995s" begin="0.8647561717689465s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 -2" dur="1.6984108111544995s" begin="0.8647561717689465s" repeatCount="indefinite"/>
+      <text x="36" y="14" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">::</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.136381918967993s" begin="6.80617170585171s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 -2" dur="2.136381918967993s" begin="6.80617170585171s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="17" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">{}</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.6074364228080953s" begin="2.8409368668470805s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 2" dur="1.6074364228080953s" begin="2.8409368668470805s" repeatCount="indefinite"/>
+      <text x="18" y="17" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">!</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.7825853763336081s" begin="5.487938077425267s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 2" dur="1.7825853763336081s" begin="5.487938077425267s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="36" y="10" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">/&gt;</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.9630005098313628s" begin="10.871260318821495s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 6" dur="1.9630005098313628s" begin="10.871260318821495s" repeatCount="indefinite"/>
+      <text x="36" y="10" text-anchor="start" fill="#ffa657" font-size="4.8" font-family="monospace" font-weight="bold">*</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.7123239441637843s" begin="1.2489562623091954s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 6" dur="1.7123239441637843s" begin="1.2489562623091954s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="13" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">[]</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.3716416737116686s" begin="4.32441078386026s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 -2" dur="2.3716416737116686s" begin="4.32441078386026s" repeatCount="indefinite"/>
+      <text x="18" y="13" text-anchor="end" fill="#d2a8ff" font-size="4.8" font-family="monospace" font-weight="bold">&lt;</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.315005759507319s" begin="5.65321980659345s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 -2" dur="2.315005759507319s" begin="5.65321980659345s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
       <text x="36" y="16" text-anchor="start" fill="#58a6ff" font-size="4.8" font-family="monospace" font-weight="bold">[</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.785812491418104s" begin="7.1131188095566955s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 14 2" dur="1.785812491418104s" begin="7.1131188095566955s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.6996751727164223s" begin="10.08870319605257s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 2" dur="1.6996751727164223s" begin="10.08870319605257s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="18" y="9" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">&lt;/&gt;</text>
-      <animate attributeName="opacity" values="0; 0.8; 0" dur="2.7516296739106703s" begin="6.641978147916156s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0; -14 6" dur="2.7516296739106703s" begin="6.641978147916156s" repeatCount="indefinite"/>
+      <text x="18" y="9" text-anchor="end" fill="#7ee787" font-size="4.8" font-family="monospace" font-weight="bold">;</text>
+      <animate attributeName="opacity" values="0; 0.8; 0" dur="1.8517453379787223s" begin="1.1772773358040327s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 6" dur="1.8517453379787223s" begin="1.1772773358040327s" repeatCount="indefinite"/>
     </g>
 
   </g>
@@ -390,6 +390,6 @@
 
   <text x="585" y="192" text-anchor="end" 
         fill="#B8A9C9" font-family="'Varela Round', 'Nunito', sans-serif" font-size="10" font-style="italic">
-    last update: 2026-12-30
+    last update: 2026-12-31
   </text>
 </svg>
